@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="bg" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<title>Кичур: фризьорски салон в Пловдив, цени по дължина</title>
+<meta name="description" content="Фризьорски салон в Каменица, Пловдив. Избери дължина и услуга, виж цената и времето и запази час онлайн.">
+<!-- A made-up salon: keep it out of search engines. Delete this line for a real client. -->
+<meta name="robots" content="noindex">
+<meta name="page-type" content="service"><meta name="site-kind" content="other">
+<meta name="theme-color" content="#e9dcc8">
+<meta property="og:type" content="website"><meta property="og:locale" content="bg_BG">
+<meta property="og:title" content="Кичур: фризьорски салон в Пловдив">
+<meta property="og:description" content="Избери дължина и услуга, виж цената и времето, запази час.">
+<meta property="og:url" content="https://antonioburgov.github.io/kichur-hair/">
+<meta property="og:image" content="https://antonioburgov.github.io/kichur-hair/assets/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- The Google script's /exec address. Empty = demo calendar, nothing is sent. -->
+<meta name="booking-endpoint" content="">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/yeseva-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css"><link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/css/hero.css"><link rel="stylesheet" href="assets/css/booking.css"><link rel="stylesheet" href="assets/css/page.css">
+<script type="module" src="assets/system.js"></script><script type="module" src="assets/motion/motion.js"></script>
+</head>
+<body>
+<!-- Ideas from the Framer salon templates (Salonix: care by hair type; Scissor, Elysia: big service photos; Elysia: care at home; Lustre: map footer).
+     Warm white, copper from the hair in the film, black; Yeseva One, Geologica. Taste: service page; the client chose the scroll film. -->
+<header class="top"><div class="wrap rail">
+  <a class="skip-link" href="#main">Към съдържанието</a>
+  <a href="#top" class="brand" aria-label="Кичур, начало">Кичур</a>
+  <nav id="links" aria-label="Страницата"><a href="#hair">Твоята коса</a><a href="#prices">Цени</a><a href="#work">Услуги</a><a href="#team">Екип</a><a href="#home">Вкъщи</a><a href="#faq">Въпроси</a></nav>
+  <a href="#booking" class="cta">Запази час</a>
+  <button id="menu" type="button" aria-controls="links" aria-expanded="false">Меню</button>
+</div></header>
+
+<main id="main">
+<section id="top" class="hero" data-enter>
+  <div class="scene">
+    <picture><source media="(max-width:600px)" srcset="assets/img/hero-poster-m.webp"><img data-hero-poster src="assets/img/hero-poster.webp" alt="" fetchpriority="high"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="wrap rail scene-body">
+      <h1 class="label">Фризьорски салон в Пловдив</h1>
+      <div class="beats"><p>Сядаш до прозореца.</p><p>Кичур<br>по кичур.</p><p>Ставаш<br>с блясък.</p></div>
+      <div class="actions"><a class="cta" href="#booking">Запази час</a><a class="ghost" href="#prices">Виж цените</a></div>
+      <a data-next-slot href="#booking">Виж свободните часове</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hair"><div class="wrap rail">
+  <h2>Каква е косата ти?</h2>
+  <div id="needs"></div>
+</div></section>
+
+<section class="sec copper" id="prices"><div class="wrap rail">
+  <div class="pricer">
+    <div class="ask">
+      <h2>Цена според дължината</h2>
+      <fieldset id="lengths"><legend>Колко е дълга?</legend></fieldset>
+      <fieldset id="works"><legend>Какво ще правим?</legend></fieldset>
+    </div>
+    <div class="bill">
+      <p id="bill-name"></p>
+      <p id="bill-price"></p>
+      <p id="bill-time"></p>
+      <a class="cta" id="bill-go" href="#booking">Запази час</a>
+      <p class="note">Измиването и сешоарът след подстригване и боядисване са вътре в цената.</p>
+      <p id="bill-say" class="unseen" role="status"></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="wrap rail">
+  <h2>Какво правим</h2>
+  <div class="works" data-assumed>
+    <a href="#prices" data-pick="cut" class="w1"><figure><img src="assets/img/s-cut.webp" width="1500" height="1000" loading="lazy" alt="Подстригване на дълга червена коса"></figure><h3>Подстригване</h3><p>Първо говорим пет минути, после режем.</p><b>от 28 €</b></a>
+    <a href="#prices" data-pick="color" class="w2"><figure><img src="assets/img/s-color.webp" width="1000" height="1250" loading="lazy" alt="Нанасяне на боя с четка върху фолио"></figure><h3>Боядисване</h3><p>Мострата е на твой кичур, преди да смесим боята.</p><b>от 48 €</b></a>
+    <a href="#prices" data-pick="care" class="w3"><figure><img src="assets/img/s-care.webp" width="1000" height="1250" loading="lazy" alt="Измиване на коса в мивка"></figure><h3>Грижа</h3><p>Маска под топла кърпа и масаж на скалпа.</p><b>от 22 €</b></a>
+    <a href="#prices" data-pick="blow" class="w4"><figure><img src="assets/img/s-dry.webp" width="1500" height="1000" loading="lazy" alt="Сушене на коса със сешоар и четка"></figure><h3>Сешоар</h3><p>За половин час, и преди работа: отваряме в девет.</p><b>от 18 €</b></a>
+  </div>
+</div></section>
+
+<section class="sec ink" id="team"><div class="wrap rail">
+  <h2>Кой ще те подстриже</h2>
+  <div id="people"></div>
+</div></section>
+
+<section class="sec" id="home"><div class="wrap rail">
+  <div class="after">
+    <figure><img src="assets/img/care.webp" width="1500" height="1000" loading="lazy" alt="Три кафяви шишета на светъл фон"></figure>
+    <h2>За да издържи цветът</h2>
+    <ol data-assumed>
+      <li><b>2 дни</b><p>Не я мий след боядисване. Цветът се затваря бавно.</p></li>
+      <li><b>2 пъти седмично</b><p>Мий с хладка вода и шампоан за боядисана коса.</p></li>
+      <li><b>6 седмици</b><p>Ела за корените. Тогава боядисваме само тях.</p></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap rail">
+  <h2>Питат ни често</h2>
+  <div class="asks">
+    <details open><summary>Да дойда ли с измита коса?</summary><p>Няма нужда. Мием преди подстригване, а за боядисване е по-добре косата да не е мита същия ден.</p></details>
+    <details><summary>Не знам каква дължина да избера</summary><p>Избери по най-дългия кичур. Ако сгрешиш, оправяме цената на място, преди да започнем.</p></details>
+    <details><summary>Имам чувствителна кожа. Може ли боя?</summary><p>Първо правим проба зад ухото, поне 48 часа по-рано. Безплатна е. При предишна реакция питай лекар.</p></details>
+    <details><summary>Ако не харесам резултата?</summary><p>Кажи ни до седем дни. Поправяме подстрижката или тона без пари.</p></details>
+    <details><summary>Как се отказва час?</summary><p>До 4 часа по-рано, от страницата с резервацията. Без такса.</p></details>
+  </div>
+</div></section>
+
+<section class="sec tint" id="booking"><div class="wrap rail">
+  <h2 tabindex="-1">Запази час</h2>
+  <p id="mode"></p>
+  <p id="say" class="unseen" role="status"></p>
+  <div id="calendar"></div>
+  <noscript>Включи JavaScript за достъп до календара.</noscript>
+</div></section>
+</main>
+
+<dialog id="with" aria-labelledby="with-name">
+  <div class="who"><figure><img src="data:," width="800" height="898" alt=""></figure><div><h2 id="with-name" tabindex="-1"></h2><p class="role"></p><p class="days"></p></div></div>
+  <div class="with-main"></div>
+  <button type="button" id="with-close" aria-label="Затвори календара"><i></i></button>
+</dialog>
+
+<footer>
+  <div class="map"><iframe loading="lazy" title="Карта: Каменица, Пловдив" src="https://www.google.com/maps?q=%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B0%2C+%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2&amp;z=15&amp;hl=bg&amp;output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  <div class="wrap rail">
+    <div class="foot">
+      <p class="big">Столът до прозореца е свободен.</p>
+      <div><p>Каменица, Пловдив</p><p><a href="mailto:zdravei@kichur.example">Пиши ни</a></p></div>
+      <dl id="hours" data-assumed></dl>
+      <a class="cta" href="#booking">Запази час</a>
+    </div>
+    <details id="privacy"><summary>Лични данни</summary><p id="policy"></p><p>Картата се зарежда от Google Maps, когато стигнеш до нея. Google получава IP адреса ти.</p></details>
+    <p class="credit">Демо · Elunex · Снимки: Pexels</p>
+  </div>
+</footer>
+
+<div class="dock"><a href="#prices">Виж цените</a><a class="cta" href="#booking">Запази час</a></div>
+
+<script src="assets/js/hero-frames.js"></script><script src="assets/js/hero-scrub.js"></script><script src="assets/js/hero-steps.js"></script>
+<script src="assets/js/config.js"></script><script src="assets/js/booking-core.js"></script><script src="assets/js/booking-api.js"></script>
+<script src="assets/js/booking-ui.js"></script><script src="assets/js/hair-core.js"></script><script src="assets/js/site.js"></script>
+</body>
+</html>
