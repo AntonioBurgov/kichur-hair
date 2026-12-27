@@ -199,3 +199,7 @@ footer { padding: 0 0 28px; background: var(--black); color: var(--cream); }
 @media (prefers-reduced-motion: reduce) {
   header.top, .dock, #needs article, #needs .plan, .works img, #people img, .asks summary::after { transition: none; }
 }
+
+/* These headings take focus by script, so a screen reader starts from them. Nobody can act on them: no ring */
+#booking h2:focus, .who h2:focus, #with .who h2:focus:not(:focus-visible) { outline: none !important; }
+.works h3 { font-size: min(32px, 8vw); hyphens: manual; -webkit-hyphens: manual; overflow-wrap: normal; }
