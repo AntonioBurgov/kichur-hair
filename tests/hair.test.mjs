@@ -25,7 +25,7 @@ test('each kind of hair leads to real work and has a photo', () => {
   }
 });
 test('every "from" price on the page is the short-hair price of that work', () => {
-  const cards = [...html.matchAll(/data-pick="(\w+)"[\s\S]*?от (\d+) €/g)];
+  const cards = [...html.matchAll(/data-pick="(\w+)"[\s\S]*?от (\d+)[ \u00a0]€/g)];
   assert.equal(cards.length, 4);
   for (const [, key, eur] of cards) assert.equal(Number(eur), cfg.PRICES.find((p) => p.key === key).s[0], key);
 });
